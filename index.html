@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Scheme Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="simpleTitle">
+        <h1>Color Scheme Generator</h1>
+        <p>by Madao</p>
+    </header>
+
+    <main class="generator">
+        <div class="form">
+            <input type="color" id="seed">
+            <select name="colors" id="colors">
+                <option value="monochrome">Monochrome</option>
+                <option value="monochrome-dark">Monochrome Dark</option>
+                <option value="monochrome-light">Monochrome Light</option>
+                <option value="analogic">Analogic</option>
+                <option value="complement">Complement</option>
+                <option value="analogic-complement">Analogic Complement</option>
+                <option value="triad">Triad</option>
+            </select>
+            <button id="color-btn">Generate</button>
+        </div>
+
+        <section id="palette">
+            <div class="color-col" onclick="copyText(0)">
+                <div class="color-display"></div>
+                <p class="color-hex"></p>
+            </div>
+
+            <div class="color-col" onclick="copyText(1)">
+                <div class="color-display"></div>
+                <p class="color-hex"></p>
+            </div>
+            
+            <div class="color-col" onclick="copyText(2)">
+                <div class="color-display"></div>
+                <p class="color-hex"></p>
+            </div>
+            
+            <div class="color-col" onclick="copyText(3)">
+                <div class="color-display"></div>
+                <p class="color-hex"></p>
+            </div>
+            
+            <div class="color-col" onclick="copyText(4)">
+                <div class="color-display"></div>
+                <p class="color-hex"></p>
+            </div>
+            
+        </section>
+    </main>
+
+
+
+    <script src="index.js"></script>
+</body>
+</html>

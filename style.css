@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Karla', sans-serif;
+    background: rgb(25, 25, 82);
+    color: white;
+}
+
+.simpleTitle {
+    text-align: center;
+    padding: 1em 0;
+}
+
+.simpleTitle h1 {
+    margin: 0;
+    font-size:3rem;
+}
+
+.simpleTitle p
+{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.generator {
+    width: 100%;
+    text-align: center;
+}
+
+.form {
+    margin: 1em auto 2em;
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+}
+
+#color-btn {
+    border: none;
+    background: #222;
+    color: white;
+    padding: 0.5em 1em;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.5s;
+}
+
+#color-btn:hover {
+    background: #444;
+}
+
+#palette {
+    display: flex;
+    height: 70vh;
+    width: 100%;
+}
+
+.color-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.color-display {
+    flex: 1;
+    cursor: pointer;
+}
+
+.color-hex {
+    background: rgba(255, 255, 255, 0.7);
+    margin: 0;
+    padding: 0.6em 0;
+    font-weight: bold;
+    font-size: 0.95rem;
+    cursor: pointer;
+    user-select: none;
+       transition: 0.5s;
+}
+
+.color-col:hover .color-hex {
+    background: black;
+    color: #fff;
+}
+
+@media screen and (max-width: 600px) {
+    #palette {
+        flex-direction: column;
+        height: auto;
+    }
+    .color-display {
+        height: 100px;
+    }
+}
